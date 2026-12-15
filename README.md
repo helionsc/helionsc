@@ -6,6 +6,8 @@
 
 Transformo ideias e necessidades do dia a dia em aplicações para organizar informações, acompanhar investimentos e simplificar rotinas.
 
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Helio_Carneiro-0A66C2?style=for-the-badge)](https://www.linkedin.com/in/helio-carneiro-16377015b/)
+
 **[Conheça o Finace na App Store](https://apps.apple.com/br/app/finace/id6831357797)** · **[Explore meus projetos](https://github.com/helionsc?tab=repositories)**
 
 </div>
@@ -112,6 +114,6 @@ Utilizo **Jira, Azure AD, Microsoft Server, SQL, Postman e APIs** na minha traje
 
 **Vamos conversar sobre finanças, tecnologia e aplicativos.**
 
-[Explore os repositórios](https://github.com/helionsc?tab=repositories) · [Conheça o Finace](https://apps.apple.com/br/app/finace/id6831357797)
+[LinkedIn](https://www.linkedin.com/in/helio-carneiro-16377015b/) · [Explore os repositórios](https://github.com/helionsc?tab=repositories) · [Conheça o Finace](https://apps.apple.com/br/app/finace/id6831357797)
 
 </div>
