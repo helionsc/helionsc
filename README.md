@@ -12,7 +12,9 @@ Transformo ideias e necessidades do dia a dia em aplicações para organizar inf
 
 ---
 
-## Sobre mim
+## 👨‍💻 Sobre mim
+
+Sou **desenvolvedor na PHSystem**, com experiência em **projetos para grandes bancos**. Minha trajetória une o trabalho com sistemas corporativos ao desenvolvimento de aplicativos próprios, com interesse especial em soluções para o universo financeiro.
 
 Minha atuação conecta **finanças e tecnologia**, com foco na criação de aplicativos e ferramentas digitais. Nos meus projetos, exploro desde acompanhamento de investimentos e gestão patrimonial até sistemas de estoque, RH e ferramentas para equipes.
 
@@ -63,7 +65,29 @@ As ferramentas clínicas são apresentadas aqui como projetos de software; seu c
 
 </details>
 
+## 🧰 Ferramentas do meu dia a dia
+
+<p align="center">
+  <img alt="Jira" src="https://img.shields.io/badge/Jira-0052CC?style=for-the-badge&logo=jira&logoColor=white" />
+  <img alt="Azure AD" src="https://img.shields.io/badge/🔐_Azure_AD-0078D4?style=for-the-badge" />
+  <img alt="Microsoft Server" src="https://img.shields.io/badge/🖥️_Microsoft_Server-0078D6?style=for-the-badge" />
+  <img alt="SQL" src="https://img.shields.io/badge/🗄️_SQL-336791?style=for-the-badge" />
+  <img alt="Postman" src="https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white" />
+  <img alt="APIs" src="https://img.shields.io/badge/🔗_APIs-6C47FF?style=for-the-badge" />
+</p>
+
+Utilizo **Jira, Azure AD, Microsoft Server, SQL, Postman e APIs** na minha trajetória em tecnologia, conectando desenvolvimento, dados, integrações e ferramentas do ambiente corporativo.
+
 ## 🛠️ Tecnologias aplicadas
+
+<p align="center">
+  <img alt="JavaScript" src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" />
+  <img alt="HTML5" src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white" />
+  <img alt="CSS" src="https://img.shields.io/badge/CSS-663399?style=for-the-badge&logo=css&logoColor=white" />
+  <img alt="Vercel" src="https://img.shields.io/badge/Vercel-000000?style=for-the-badge&logo=vercel&logoColor=white" />
+  <img alt="Supabase" src="https://img.shields.io/badge/Supabase-3FCF8E?style=for-the-badge&logo=supabase&logoColor=black" />
+  <img alt="PostgreSQL" src="https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white" />
+</p>
 
 | Área | Tecnologias e práticas presentes nos projetos |
 | :--- | :--- |
