@@ -39,6 +39,16 @@ O Finace conecta meu interesse em finanças ao desenvolvimento de um produto dis
 
 **[→ Ver o Finace na App Store](https://apps.apple.com/br/app/finace/id6831357797)**
 
+## 💼 Lume PJ — Gestão para profissionais PJ
+
+Aplicação voltada à organização da rotina financeira e fiscal de quem atua como pessoa jurídica, reunindo **controle de faturas, notas fiscais e impostos**.
+
+- **🧾 Faturas:** controle das faturas para acompanhar a rotina de cobrança.
+- **📄 Notas fiscais:** organização e acompanhamento das notas fiscais.
+- **🏛️ Impostos:** controle dos impostos para apoiar a gestão das obrigações do PJ.
+
+O Lume PJ amplia meu portfólio de soluções financeiras, com foco nas necessidades de quem administra a própria atividade profissional.
+
 ## 🚀 Projetos em destaque
 
 | Projeto | O que faz | Destaques técnicos |
