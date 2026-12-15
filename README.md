@@ -16,7 +16,7 @@ Transformo ideias e necessidades do dia a dia em aplicações para organizar inf
 
 ## 👨‍💻 Sobre mim
 
-Sou **desenvolvedor na PHSystem**, com experiência em **projetos para grandes bancos**. Minha trajetória une o trabalho com sistemas corporativos ao desenvolvimento de aplicativos próprios, com interesse especial em soluções para o universo financeiro.
+Sou **desenvolvedor na Pega System**, com experiência em **projetos para grandes bancos**. Minha trajetória une o trabalho com sistemas corporativos ao desenvolvimento de aplicativos próprios, com interesse especial em soluções para o universo financeiro.
 
 Minha atuação conecta **finanças e tecnologia**, com foco na criação de aplicativos e ferramentas digitais. Nos meus projetos, exploro desde acompanhamento de investimentos e gestão patrimonial até sistemas de estoque, RH e ferramentas para equipes.
 
